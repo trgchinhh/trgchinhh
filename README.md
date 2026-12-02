@@ -9,7 +9,13 @@ I'm the creator of the [C Healthy](https://github.com/trgchinhh/C_healthy) libra
   <img src="https://github.com/trgchinhh/github-stats/blob/generated/languages.svg#gh-dark-mode-only">
 </p>
 
-
+<!--
+<p align="center">
+  <a href="https://ntinfo.biz">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=trgchinhh&theme=dark" />
+  </a>
+</p>
+-->
 <!--
 
 I mainly work on:
